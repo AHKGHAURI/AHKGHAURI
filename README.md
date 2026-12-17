@@ -1,7 +1,7 @@
 ## Hi, I'm Ahmad Hassan
 
 **Computer Engineering student at [NUST](https://nust.edu.pk), Pakistan.**
-I like taking an idea from a lecture or a paper and turning it into something that runs — in software, on a microcontroller, or in hardware.
+I like taking an idea from a lecture or a paper and turning it into something that runs, in software, on a microcontroller, or in hardware.
 
 <a href="https://www.linkedin.com/in/ahmad-hassan-a88a8b378/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logoColor=white"></a>
 <img alt="NUST" src="https://img.shields.io/badge/NUST-Computer%20Engineering-161B22?style=flat-square">
