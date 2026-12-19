@@ -3,7 +3,7 @@
 **Computer Engineering student at [NUST](https://nust.edu.pk), Pakistan.**
 I like taking an idea from a lecture or a paper and turning it into something that runs, in software, on a microcontroller, or in hardware.
 
-<a href="https://www.linkedin.com/in/ahmad-hassan-a88a8b378/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/ahmad-hassan-ghauri/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logoColor=white"></a>
 <img alt="NUST" src="https://img.shields.io/badge/NUST-Computer%20Engineering-161B22?style=flat-square">
 
 ---
@@ -69,6 +69,8 @@ I like taking an idea from a lecture or a paper and turning it into something th
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**FieldSight**](https://github.com/AHKGHAURI/fieldsight) ([Live Demo](https://fieldsight-sigma.vercel.app)) | Satellite crop-health & irrigation advisor combining Sentinel-2 NDVI, Open-Meteo weather, FAO-56 soil-water balance, and Urdu voice output (Capital Youth Expo 2026, Track 4). | Python · FastAPI · React · Docker |
+| [**ICT Inventory Management System**](https://github.com/AHKGHAURI/ICT-Inventory-Management-System) | Desktop application for managing employees, suppliers, and products with a unified dashboard and live database stats. | Python · Tkinter · MySQL |
 | [**24-Hour Digital Clock**](https://github.com/AHKGHAURI/digital-clock-cd4026) | HH:MM:SS clock built three ways: a CD4026 / NE555 circuit simulated in Proteus, the physical hardware, and a Verilog re-implementation verified in ModelSim. Group project for Digital Logic Design. | Verilog · Proteus · ModelSim |
 | **Vigenère Cipher File Tool** | Console program that encrypts and decrypts text files with a Vigenère cipher and a user-supplied key. Group project — repository private while I extend it. | C++ |
 
