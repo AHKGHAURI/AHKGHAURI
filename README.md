@@ -15,7 +15,7 @@ I like taking an idea from a lecture or a paper and turning it into something th
 |---|---|
 | **Digital Design, FPGA & Architecture** | Writing synchronous RTL in SystemVerilog / Verilog, exploring RISC-V architecture, and building quantized neural-network accelerators on Intel Cyclone V FPGAs (verified in Verilator, ModelSim, and on board). |
 | **Embedded Systems & Edge AI** | Interfacing analog sensor front-ends (`LM358` / `LM393`) with the ESP32, INT8 neural-network quantization, and exploring TinyML on resource-constrained hardware. |
-| **Machine Learning & Deep Learning** | Completed the *Machine Learning* (Stanford & DeepLearning.AI) and *Deep Learning* (DeepLearning.AI) Specializations; building neural networks and neuroevolution engines in PyTorch, TensorFlow, and C++17. |
+| **Machine Learning & Deep Learning** | Completed the *Machine Learning* (Stanford & DeepLearning.AI) and *Deep Learning* (DeepLearning.AI) Specializations; training and quantizing neural networks in PyTorch and TensorFlow. |
 | **Deep Reinforcement Learning** | Early exploration of DRL for 5G/6G wireless communications (Cell-Free Massive MIMO user association and adaptive resource allocation). |
 
 ### Toolbox
@@ -25,7 +25,7 @@ I like taking an idea from a lecture or a paper and turning it into something th
     <td><b>Languages</b></td>
     <td>
       <img alt="Python" src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=white">
-      <img alt="C++17" src="https://img.shields.io/badge/C++17-161B22?style=flat-square&logo=cplusplus&logoColor=white">
+      <img alt="C++" src="https://img.shields.io/badge/C++-161B22?style=flat-square&logo=cplusplus&logoColor=white">
       <img alt="SystemVerilog" src="https://img.shields.io/badge/SystemVerilog-161B22?style=flat-square">
       <img alt="Verilog" src="https://img.shields.io/badge/Verilog-161B22?style=flat-square">
     </td>
@@ -73,7 +73,6 @@ I like taking an idea from a lecture or a paper and turning it into something th
 |---|---|---|
 | **8×8 INT8 Systolic-Array TPU** *(Private repo)* | Real-time neural-network accelerator in SystemVerilog for the **Terasic DE10-Standard** (Cyclone V `5CSXFC6D6F31C6`), built with [@haseeb6111](https://github.com/haseeb6111). PyTorch-trained MLP (`784→32→10`) quantized to INT8 and verified bit-exact on FPGA hardware at **90,909 images/s** (`448 cycles / 8.96 µs @ 50 MHz`, 99/100 test accuracy) with a live USB-Blaster JTAG digit-drawing & 4-step pipeline inspector. | SystemVerilog · PyTorch · INT8 · Quartus · Verilator |
 | [**FieldSight**](https://github.com/AHKGHAURI/fieldsight) ([Live Demo](https://fieldsight-sigma.vercel.app)) | Satellite crop-health & irrigation advisor combining Sentinel-2 NDVI, Open-Meteo weather, FAO-56 soil-water balance, and Urdu voice output (Capital Youth Expo 2026, Track 4; 185 automated backend tests). | Python · FastAPI · React · Docker |
-| [**Autonomous Traffic Neuroevolution**](https://github.com/AHKGHAURI/autonomous-traffic-neuroevolution) | Autonomous vehicles learning racetrack and 4-lane highway driving via a zero-dependency C++17 neural network + genetic algorithm engine, 7-ray LIDAR sensors, and a live Java Swing dashboard. | C++17 · Neuroevolution · OOP · Java Swing |
 | [**24-Hour Digital Clock**](https://github.com/AHKGHAURI/digital-clock-cd4026) | HH:MM:SS clock built three ways: a CD4026 / NE555 circuit simulated in Proteus, physical hardware prototype, and a synchronous Verilog RTL re-implementation verified in ModelSim. | Verilog · Proteus · ModelSim |
 | **Analog Environmental Monitor + ESP32 Logger** | Pure-analog NTC thermistor window-comparator alarm (`LM358` buffer, `LM393` hysteresis, `BC547` driver) paired with an ESP32 + 0.96" OLED digital temperature readout and PC telemetry logger (NUST EDC project). | Analog Circuits · ESP32 · C++ · Python |
 | [**ICT Inventory Management System**](https://github.com/AHKGHAURI/ICT-Inventory-Management-System) | Desktop application for managing employees, suppliers, and products with a unified dashboard and live database stats. | Python · Tkinter · MySQL |
