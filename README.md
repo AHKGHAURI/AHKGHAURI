@@ -69,6 +69,7 @@ I like taking an idea from a lecture or a paper and turning it into something th
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**8×8 INT8 Systolic-Array TPU (FPGA)**](https://github.com/AHKGHAURI/fpga-systolic-tpu) | Real-time MNIST neural-network accelerator in SystemVerilog on Terasic DE10-Standard (Cyclone V): 8.96 µs/image, ~90.9k img/s, 99/100 accuracy, bit-exact with PyTorch INT8, plus live JTAG drawing inspector. | SystemVerilog · FPGA · PyTorch · Quartus |
 | [**FieldSight**](https://github.com/AHKGHAURI/fieldsight) ([Live Demo](https://fieldsight-sigma.vercel.app)) | Satellite crop-health & irrigation advisor combining Sentinel-2 NDVI, Open-Meteo weather, FAO-56 soil-water balance, and Urdu voice output (Capital Youth Expo 2026, Track 4). | Python · FastAPI · React · Docker |
 | [**ICT Inventory Management System**](https://github.com/AHKGHAURI/ICT-Inventory-Management-System) | Desktop application for managing employees, suppliers, and products with a unified dashboard and live database stats. | Python · Tkinter · MySQL |
 | [**24-Hour Digital Clock**](https://github.com/AHKGHAURI/digital-clock-cd4026) | HH:MM:SS clock built three ways: a CD4026 / NE555 circuit simulated in Proteus, the physical hardware, and a Verilog re-implementation verified in ModelSim. Group project for Digital Logic Design. | Verilog · Proteus · ModelSim |
